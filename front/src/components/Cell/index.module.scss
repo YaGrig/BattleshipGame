@@ -1,0 +1,52 @@
+.cell {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #FCE4EC;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background-color: #F5F5DC;
+  color: #333333;
+  font-weight: 700;
+  font-size: 18px;
+  transition: 
+    background-color 0.3s ease, 
+    border-color 0.3s ease, 
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.cell:hover {
+  border-color: #007BFF;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.6);
+}
+
+.ship {
+  background: linear-gradient(135deg, #636e72, #2d3436);
+  border-color: #007BFF;
+  color: #F5F5DC;
+}
+
+.hit {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  border-color: #e74c3c;
+  color: #F5F5DC;
+  box-shadow: 0 0 10px rgba(231, 76, 60, 0.8);
+}
+
+.miss {
+  background: linear-gradient(135deg, #dcdde1, #bdc3c7);
+  border-color: #bdc3c7;
+  color: #333333;
+  font-weight: normal;
+}
+
+.shipChoice {
+  background: linear-gradient(135deg, #4caf50, #ffeb3b);
+  border-color: #4caf50;
+  color: #333333;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.7);
+}

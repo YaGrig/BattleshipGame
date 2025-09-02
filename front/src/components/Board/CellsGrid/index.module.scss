@@ -1,0 +1,15 @@
+// index.module.scss
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(10, 40px);
+  grid-template-rows: repeat(10, 40px);
+  gap: 6px;
+  background-color: #f5f5dc;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(252, 228, 236, 0.5);
+  user-select: none;
+  width: max-content;
+  margin: 0 auto;
+}

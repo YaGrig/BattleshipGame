@@ -1,0 +1,20 @@
+.palette {
+  display: flex;
+  gap: 15px;
+}
+
+.button {
+  display: flex;
+}
+
+.error {
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 14px;
+  background-color: rgba(252, 228, 236, 0.5);
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #fce4ec;
+  display: inline-block;
+  margin-top: 10px;
+}

@@ -1,0 +1,35 @@
+.btn {
+  background-color: #007bff;
+  color: #f5f5dc;
+  border: 2px solid #007bff;
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease,
+    border-color 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover,
+  &:focus {
+    background-color: #fce4ec;
+    color: #333333;
+    border-color: #fce4ec;
+    box-shadow: 0 4px 12px rgba(252, 228, 236, 0.6);
+    outline: none;
+  }
+
+  &:active {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    box-shadow: none;
+  }
+
+  &:disabled {
+    background-color: #d3d3d3;
+    border-color: #d3d3d3;
+    color: #999999;
+    cursor: not-allowed;
+    box-shadow: none;
+  }
+}
